@@ -127,7 +127,7 @@
   background: transparent;
 
   font-size: 14px;
-  width: 180px;
+  width: 350px;
 }
 
 .search-icon {
@@ -156,3 +156,14 @@
   background: #e6e6e6;
 }
 
+
+
+
+
+footer{
+  display:block;
+  text-align: center;
+  padding: 3px;
+  background-color: DarkSalmon;
+  color: white;
+}
